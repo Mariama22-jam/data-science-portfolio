@@ -1,6 +1,6 @@
 # Results: heart-failure mortality
 
-*Generated automatically by `src/run.py`. Runtime 4.4 min.*
+*Generated automatically by `src/run.py`. Runtime 3.8 min.*
 
 Data: 299 patients, 96 deaths. Validation: 20 × repeated stratified 5-fold CV. Brackets are the 2.5–97.5 percentile range of the per-repeat mean (split variability).
 

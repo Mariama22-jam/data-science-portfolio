@@ -1,6 +1,6 @@
 # Results: survival ML on PBC
 
-*Generated automatically by `src/run.py`. Runtime 1.3 min.*
+*Generated automatically by `src/run.py`. Runtime 1.2 min.*
 
 Data: 312 randomised patients, 125 deaths, 19 transplants (censored).
 Validation: 10 × repeated stratified 5-fold CV (50 test folds per model). Brackets give the 2.5–97.5 percentile range of the per-repeat mean, which reflects the variability due to the random split.
